@@ -13,7 +13,7 @@ Right now I'm on an industry placement at **Book A Test Drive**.
 
 </td></tr></table>
 
-🌐 **Portfolio:** https://nandini3498.github.io/portfolio · 💼 [LinkedIn](https://www.linkedin.com/in/nandini-singla-b24) · ✉️ nandini.dd2005@gmail.com
+🌐 **Portfolio:** https://nandini3498.github.io/portfolio · 💼 [LinkedIn](https://www.linkedin.com/in/nandini-singla-b246522b5) · ✉️ nandini.dd2005@gmail.com
 
 ### 🏆 My best university work
 | Project | Subject | Result |
